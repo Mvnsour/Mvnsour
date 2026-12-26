@@ -1,72 +1,32 @@
-<div align="center">
-  <a href="https://www.linkedin.com/in/mansourmbengue/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="mailto:mansourmbg13@outlook.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="microsoft-outlook logo"  />
-  </a>
-</div>
+# Mansour Mbengue
 
-###
-<h1 align="center">Full-Stack TypeScript Developer</h1>
+Full-stack AI developer in Paris, working with TypeScript, React and Node.js. I have been coding since 2023, and I build with Claude Code agents while approving every merge myself.
 
-<h3 align="center">
-Building full-stack web applications with React, Next.js, TypeScript and PostgreSQL.
-</h3>
+Open to full-stack AI, product engineer and forward deployed engineer roles, on site in Paris or Luxembourg, or remote.
 
----
+## Projects
 
-## About Me
+**Kommit** (in progress, code not public yet)
+An AI daily stand-up for freelancers, led by an LLM, with a calendar to track commitments. Claude Code reads my Notion backlog through MCP, and 4 subagents work in a 5-step TDD workflow.
+`TypeScript` `React` `Node.js` `Express` `Prisma` `PostgreSQL`
 
-- Full-Stack Developer focused on **TypeScript**, **React**, **Next.js**, **Express.js**, **NestJS**, and **PostgreSQL**.
-- Building production-style applications with modern frontend and backend architectures.
-- Interested in software engineering, backend development, APIs, databases, and scalable systems.
-- Using **AI-assisted development workflows** for prototyping, refactoring, testing, debugging, and documentation.
-- Open to remote opportunities and collaborative development projects.
+**[AeroDrop](https://github.com/Mvnsour/aerodrop-ui)** ([live demo](https://aerodrop-ui.vercel.app))
+Pays a whole list of people in crypto at once. Paying 100 people takes 2 approvals instead of 100.
+`TypeScript` `Next.js` `Tailwind CSS` `wagmi` `Vitest`
 
----
+**[Users API](https://github.com/Mvnsour/backend-ai)**
+A REST API with sign-in, a PostgreSQL database and error messages that name the field at fault. 6 of its 8 routes require a JWT.
+`Node.js` `Express` `Supabase` `Postman`
 
-## Tech Stack
+## Tools
 
-### Frontend
+- **AI:** Claude Code (rules, skills, hooks), MCP, subagents, context engineering
+- **Front end:** TypeScript, React, Next.js, Tailwind CSS
+- **Back end:** Node.js, Express, PostgreSQL, Prisma, Supabase
+- **Testing and release:** Vitest, Playwright, Postman, GitHub Actions, Vercel
 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+## Contact
 
-### Backend
+[LinkedIn](https://www.linkedin.com/in/mansourmbengue/) · [m.mansour.dev@proton.me](mailto:m.mansour.dev@proton.me)
 
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-
-### Database
-
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
----
-
-## Current Focus
-
-- Building full-stack applications with **React**, **Next.js**, **Express.js**, **NestJS**, and **PostgreSQL**.
-- Writing clean, maintainable, and scalable **TypeScript** code.
-- Strengthening backend architecture, API design, database design, and software engineering skills.
-
-### Connect
-<p align="center">
-  <a href="mailto:mansourmbg13@outlook.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="microsoft-outlook logo"  />
-  </a>
-<a href="https://www.linkedin.com/in/mansourmbengue/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-bd93f9?style=for-the-badge&logo=vercel&logoColor=white" alt="portfolio" /></a>
-</p>
+I speak French (C2), English (B2) and Spanish (B2).
