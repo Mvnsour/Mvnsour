@@ -1,6 +1,6 @@
-# Mansour Mbengue
+# Agentic Full-stack AI Developer 
 
-Full-stack AI developer in Paris, working with TypeScript, React and Node.js. I have been coding since 2023, and I build with Claude Code agents while approving every merge myself.
+Working with TypeScript, React and Node.js. I have been coding since 2023, and I build with Claude Code agents while approving every merge myself.
 
 Open to full-stack AI, product engineer and forward deployed engineer roles, on site in Paris or Luxembourg, or remote.
 
