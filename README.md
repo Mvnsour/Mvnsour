@@ -14,10 +14,6 @@ An AI daily stand-up for freelancers, led by an LLM, with a calendar to track co
 A REST API with sign-in, a PostgreSQL database and error messages that name the field at fault. 6 of its 8 routes require a JWT.
 `Node.js` `Express` `Supabase` `Postman`
 
-**[Users API](https://github.com/Mvnsour/backend-ai)**
-A REST API with sign-in, a PostgreSQL database and error messages that name the field at fault. 6 of its 8 routes require a JWT.
-`Node.js` `Express` `Supabase` `Postman`
-
 **[AeroDrop](https://github.com/Mvnsour/aerodrop-ui)** ([live demo](https://aerodrop-ui.vercel.app))
 Pays a whole list of people in crypto at once. Paying 100 people takes 2 approvals instead of 100.
 `TypeScript` `Next.js` `Tailwind CSS` `wagmi` `Vitest`
